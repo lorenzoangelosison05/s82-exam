@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>5AM Gang Training Club</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+
+<body>
+  <!-- NAVBAR (required class="navbar") -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="#home" aria-label="Go to home">
+        <span class="brand-mark">5AM</span>
+        <span class="brand-name">5AM Gang Training Club</span>
+      </a>
+
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Toggle menu">Menu</button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" data-link>Home</a>
+        <a href="#categories-section" data-link>Categories</a>
+        <a href="#about" data-link>About</a>
+        <a href="#contact" data-link>Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HOME (required id="home") -->
+  <main id="home">
+    <!-- INTRODUCTION (required id="introduction") -->
+    <section class="hero" id="introduction">
+      <div class="hero-bg" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <h1>Running tips<br/>Online, Anytime.</h1>
+        <p class="subtitle">Learn from the best, be your best. Simple guides for training, workouts, and race prep.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#featured">Improve now</a>
+          <a class="btn btn-outline" href="#categories-section">Browse categories</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED (required id="featured") -->
+    <section class="section" id="featured">
+      <div class="container">
+        <div class="section-head">
+          <h2>Featured</h2>
+          <p class="muted">Quick start picks to help you improve this week.</p>
+        </div>
+
+        <div class="cards">
+          <article class="card resource" data-level="beginner" data-price="free" data-keywords="training weekly mileage progression base">
+            <h3>Weekly Progression Basics</h3>
+            <p class="muted">Build mileage safely with consistency and cutback weeks.</p>
+            <div class="card-actions">
+              <a class="link" href="#weekly-progression">View resource</a>
+              <a class="link" href="#categories-section">Categories</a>
+            </div>
+          </article>
+
+          <article class="card resource" data-level="intermediate" data-price="free" data-keywords="marathon long run marathon pace fueling">
+            <h3>Marathon Long Run Strategy</h3>
+            <p class="muted">Structure long runs and add marathon pace segments wisely.</p>
+            <div class="card-actions">
+              <a class="link" href="#marathon-long-run">View resource</a>
+              <a class="link" href="#resources">All resources</a>
+            </div>
+          </article>
+
+          <article class="card resource" data-level="advanced" data-price="free" data-keywords="vo2max intervals 5k pace track reps">
+            <h3>VO2max Interval Structure</h3>
+            <p class="muted">Rep length, recovery, and volume guidelines for speed.</p>
+            <div class="card-actions">
+              <a class="link" href="#vo2max">View resource</a>
+              <a class="link" href="#resources">All resources</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATEGORIES SECTION (required id="categories-section") -->
+    <section class="section" id="categories-section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Categories</h2>
+          <p class="muted">Choose a focus area. Links scroll to the right resources.</p>
+        </div>
+
+        <!-- CATEGORY LISTINGS (required id="categories") -->
+        <div class="cards" id="categories">
+          <article class="card">
+            <h3>Training Plans</h3>
+            <p class="muted">Weekly structure, mileage progression, and fundamentals.</p>
+            <div class="card-actions">
+              <a class="link" href="#weekly-progression">View resources</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>Workouts</h3>
+            <p class="muted">Long run, fartlek, and VO2max sessions.</p>
+            <div class="card-actions">
+              <a class="link" href="#marathon-long-run">Marathon long run</a>
+              <a class="link" href="#tempo">Tempo</a>
+              <a class="link" href="#vo2max">VO2max</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- SAMPLE RESOURCES (required id="resources") -->
+        <div class="resources-wrap">
+          <div class="section-head">
+            <h2>Resources</h2>
+            <p class="muted">Search and filter.</p>
+          </div>
+
+          <div class="filters">
+            <input id="searchInput" type="search" placeholder="Search tempo, marathon, VO2, cadence..." />
+            <div class="chips">
+              <button class="chip active" type="button" data-filter="all">All</button>
+              <button class="chip" type="button" data-filter="beginner">Beginner</button>
+              <button class="chip" type="button" data-filter="intermediate">Intermediate</button>
+              <button class="chip" type="button" data-filter="advanced">Advanced</button>
+              <button class="chip chip-outline" id="clearBtn" type="button">Clear</button>
+            </div>
+          </div>
+
+          <div class="list" id="resources">
+            <a class="list-item resource"
+               id="weekly-progression"
+               href="https://www.youtube.com/watch?v=Hr6FbA3xr7I"
+               target="_blank" rel="noreferrer"
+               data-level="beginner" data-price="free"
+               data-keywords="weekly mileage progression base training plan"
+            >
+              <div>
+                <div class="list-title">Weekly Progression Basics</div>
+                <div class="muted">Build mileage safely with cutback weeks and consistency.</div>
+              </div>
+              <span class="pill">Beginner</span>
+            </a>
+
+            <a class="list-item resource"
+               id="marathon-long-run"
+               href="https://www.youtube.com/watch?v=VRimgg7hc1k"
+               target="_blank" rel="noreferrer"
+               data-level="intermediate" data-price="free"
+               data-keywords="marathon long run marathon pace fueling workouts"
+            >
+              <div>
+                <div class="list-title">Marathon Long Run Strategy</div>
+                <div class="muted">Long run structure plus marathon pace segments.</div>
+              </div>
+              <span class="pill">Intermediate</span>
+            </a>
+
+            <a class="list-item resource"
+               id="tempo"
+               href="https://www.instagram.com/p/DVI4AXGEpzz/?img_index=1"
+               target="_blank" rel="noreferrer"
+               data-level="beginner" data-price="free"
+               data-keywords="fartlek tempo speed play intervals beginner workout"
+            >
+              <div>
+                <div class="list-title">Tempo for Beginners</div>
+                <div class="muted">Simple speed sessions without a track.</div>
+              </div>
+              <span class="pill">Beginner</span>
+            </a>
+
+            <a class="list-item resource"
+               id="vo2max"
+               href="https://www.youtube.com/watch?v=rv8EI5xFGUA"
+               target="_blank" rel="noreferrer"
+               data-level="advanced" data-price="free"
+               data-keywords="vo2max intervals 5k pace track reps workout"
+            >
+              <div>
+                <div class="list-title">VO2max Interval Structure</div>
+                <div class="muted">Rep length, recovery, and volume guidelines.</div>
+              </div>
+              <span class="pill">Advanced</span>
+            </a>
+
+            <a class="list-item resource"
+               id="recovery-basics"
+               href="https://www.sleepfoundation.org/physical-activity/exercise-and-sleep"
+               target="_blank" rel="noreferrer"
+               data-level="beginner" data-price="free"
+               data-keywords="recovery sleep soreness adaptation"
+            >
+              <div>
+                <div class="list-title">Recovery Basics</div>
+                <div class="muted">Sleep and easy days that improve performance.</div>
+              </div>
+              <span class="pill">Beginner</span>
+            </a>
+          </div>
+
+          <p id="noResults" class="muted" style="display:none; margin-top:12px;">
+            No resources match your search. Try clearing filters.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT (required id="about") -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head">
+          <h2>About</h2>
+          <p class="muted">A clean running resource hub. Everything on one page.</p>
+        </div>
+
+        <!-- MISSION (required id="mission") -->
+        <div class="split">
+          <div class="box" id="mission">
+            <h3>Mission statement</h3>
+            <p class="muted">
+              5AM Gang Training Club exists to help runners improve with simple, proven principles
+              like consistency, smart workouts, and recovery.
+            </p>
+          </div>
+
+          <div class="box">
+            <h3>What you will find</h3>
+            <ul class="muted">
+              <li>Training plan fundamentals</li>
+              <li>Workout ideas long run fartlek VO2max</li>
+              <li>Race prep and pacing</li>
+              <li>Recovery basics</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT (required id="contact") -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head">
+          <h2>Contact</h2>
+          <p class="muted">Send a suggestion or request a category.</p>
+        </div>
+
+        <div class="split">
+          <div class="box">
+            <h3>Contact information</h3>
+            <p class="muted">
+              Email: <a class="inline-link" href="mailto:testing@5amgang.example">testing@5amgang.example</a><br/>
+              
+            </p>
+          </div>
+
+          <div class="box">
+            <h3>Message</h3>
+            <form id="contactForm" class="form">
+              <input required id="name" placeholder="Your name" />
+              <input required id="email" type="email" placeholder="Your email" />
+              <textarea required id="message" rows="4" placeholder="Your message"></textarea>
+              <button class="btn" type="submit">Submit</button>
+              <p id="formStatus" class="muted"></p>
+            </form>
+          </div>
+        </div>
+
+        <footer class="footer">
+          © <span id="year"></span> 5AM Gang Training Club
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    // Mobile menu
+    const menuBtn = document.getElementById("menuBtn");
+    const navLinks = document.getElementById("navLinks");
+    menuBtn.addEventListener("click", () => navLinks.classList.toggle("open"));
+
+    // Active nav highlight
+    const linkEls = document.querySelectorAll("[data-link]");
+    const watchIds = ["home", "categories-section", "about", "contact"];
+    const sections = watchIds.map(id => document.getElementById(id)).filter(Boolean);
+
+    function setActive(id){
+      linkEls.forEach(a => a.classList.toggle("active", a.getAttribute("href") === "#" + id));
+    }
+
+    const observer = new IntersectionObserver((entries) => {
+      const visible = entries
+        .filter(e => e.isIntersecting)
+        .sort((a,b) => b.intersectionRatio - a.intersectionRatio)[0];
+      if (visible?.target?.id) setActive(visible.target.id);
+    }, { threshold: [0.35, 0.55] });
+
+    sections.forEach(s => observer.observe(s));
+
+    // Filters + search
+    const searchInput = document.getElementById("searchInput");
+    const clearBtn = document.getElementById("clearBtn");
+    const chips = Array.from(document.querySelectorAll(".chip[data-filter]"));
+    const resources = Array.from(document.querySelectorAll(".resource"));
+    const noResults = document.getElementById("noResults");
+
+    let activeFilter = "all";
+
+    function matchesFilter(el){
+      if (activeFilter === "all") return true;
+      return el.dataset.level === activeFilter;
+    }
+
+    function matchesSearch(el){
+      const q = (searchInput.value || "").trim().toLowerCase();
+      if (!q) return true;
+      const hay = ((el.dataset.keywords || "") + " " + el.innerText).toLowerCase();
+      return hay.includes(q);
+    }
+
+    function apply(){
+      let shown = 0;
+      resources.forEach(el => {
+        const ok = matchesFilter(el) && matchesSearch(el);
+        el.style.display = ok ? "" : "none";
+        if (ok) shown++;
+      });
+      noResults.style.display = shown === 0 ? "" : "none";
+    }
+
+    chips.forEach(chip => {
+      chip.addEventListener("click", () => {
+        chips.forEach(c => c.classList.remove("active"));
+        chip.classList.add("active");
+        activeFilter = chip.dataset.filter;
+        apply();
+      });
+    });
+
+    searchInput.addEventListener("input", apply);
+    clearBtn.addEventListener("click", () => {
+      searchInput.value = "";
+      activeFilter = "all";
+      chips.forEach(c => c.classList.remove("active"));
+      chips.find(c => c.dataset.filter === "all")?.classList.add("active");
+      apply();
+    });
+
+    // Contact form (demo)
+    const form = document.getElementById("contactForm");
+    const statusEl = document.getElementById("formStatus");
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      statusEl.textContent = "Thanks! Message received.";
+      form.reset();
+    });
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
